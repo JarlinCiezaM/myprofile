@@ -1,0 +1,23 @@
+* {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.title {
+    color: brown;
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.text {
+    color: brown;
+}
+
+#firstlist {
+    color: red;
+}
+
+#secondlist {
+    color: green;
+}
